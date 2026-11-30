@@ -5,5 +5,8 @@
     <string name="sign_up">Sign up</string>
     <string name="log_in">Log in</string>
     <string name="or_continue_with">Or Continue with</string>
+    <string name="login_title">LOGIN</string>
+    <string name="enter_your_phone_number">Enter Your Phone Number</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
 
 </resources>
