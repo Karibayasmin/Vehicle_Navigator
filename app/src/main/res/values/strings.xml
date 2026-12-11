@@ -8,10 +8,18 @@
     <string name="login_title">LOGIN</string>
     <string name="enter_your_phone_number">Enter Your Phone Number</string>
     <string name="don_t_have_an_account">Don\'t have an account?</string>
+
+    <!-- SignUp Activity-->
+
     <string name="name">Name</string>
     <string name="email">Email</string>
     <string name="phone">Phone</string>
     <string name="already_have_an_account">Already have an account?</string>
     <string name="login">Login</string>
+
+    <!--Vehicle Routes Activity-->
+
+    <string name="vehicle_name">Vehicle Name</string>
+    <string name="destination_start_destination_end">Destination Start - Destination End</string>
 
 </resources>
