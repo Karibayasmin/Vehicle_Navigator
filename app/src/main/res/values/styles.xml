@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <style name="TextPrimary">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextSecondary">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="rounded_container">
+        <item name="android:background">@drawable/bg_theme_aware_round_rectangle</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:padding">20dp</item>
+    </style>
+    
+</resources>

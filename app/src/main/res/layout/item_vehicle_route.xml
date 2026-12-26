@@ -5,15 +5,15 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     tools:context=".ui.activity.VehicleRouteListActivity"
-    android:padding="20dp">
+    android:layout_margin="8dp"
+    style="@style/rounded_container">
 
     <androidx.appcompat.widget.AppCompatTextView
         android:id="@+id/textView_vehicle_name"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:text="@string/vehicle_name"
-        android:textSize="18sp"
-        android:textColor="@color/black"
+        style="@style/TextPrimary"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -23,8 +23,7 @@
         android:id="@+id/textview_route_name"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:textSize="14sp"
-        android:textColor="@color/black"
+        style="@style/TextSecondary"
         android:text="@string/destination_start_destination_end"
         app:layout_constraintTop_toBottomOf="@+id/textView_vehicle_name"
         app:layout_constraintStart_toStartOf="parent"
